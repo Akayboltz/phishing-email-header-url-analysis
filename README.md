@@ -25,7 +25,9 @@ The analysis includes:
 
 This repository is for educational and defensive-security purposes only.
 
-The email content is analyzed from an available text copy. No attachment was available, downloaded, executed, or analyzed. No malware sample was created, modified, distributed, or executed as part of this project.
+The email is analyzed from an available raw EML file and text copy. No attachment
+was available, downloaded, executed, or analyzed. No malware sample was created,
+modified, distributed, or executed as part of this project.
 
 This project must not be used for unauthorized testing, fraud, harassment, spam, credential theft, or any malicious activity.
 
