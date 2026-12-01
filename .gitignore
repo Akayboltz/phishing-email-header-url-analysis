@@ -1,0 +1,34 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Sensitive files
+.env
+*.key
+*.pem
+credentials/
+secrets/
+
+# Cybersecurity artifacts that should not be uploaded
+*.exe
+*.dll
+*.scr
+*.vbs
+*.js
+*.ps1
+*.zip
+*.rar
+*.7z
+malware-samples/
+sandbox-artifacts/
