@@ -1,0 +1,17 @@
+## URL Analysis Result
+
+The embedded URL was submitted to urlscan.io for analysis.
+
+urlscan.io returned the following error:
+
+HTTP 400 Error  
+DNS Error - Could not resolve domain
+
+The domain blog1segmentomydomaine2bra.me could not be resolved to a valid
+IPv4 or IPv6 address. Therefore, urlscan.io could not load the page or capture
+a screenshot.
+
+This indicates that the domain may no longer be active, may have expired, or
+may have had its DNS records removed. However, the URL remains suspicious
+because it is embedded in an email impersonating Banco do Bradesco Livelo and
+does not appear to be associated with an official bank domain.
