@@ -65,9 +65,8 @@ An inbound phishing email impersonating **Banco do Bradesco Livelo** was analyze
 
 ---
 
-## 6. Verdict & Remediation Actions
-* **Final Verdict:** **Malicious — Credential / Loyalty Point Phishing**
-* **Recommended SOC Response:**
-  1. **Block Infrastructure:** Add `137[.]184[.]34[.]4` to firewall and Secure Email Gateway (SEG) blocklists.
-  2. **Block Sender:** Block `banco.bradesco@atendimento[.]com[.]br` and quarantine inbound messages matching the `Message-ID` or subject line across all corporate mailboxes.
-  3. **Payload Analysis:** Decode the Base64 HTML body in an isolated sandbox to extract destination URLs, detonate them in URLScan.io/VirusTotal, and block malicious domains at the web proxy.
+Final Verdict: High-Confidence Phishing — Banco do Bradesco Livelo Impersonation
+
+The embedded URL could not be resolved during analysis, indicating that the
+phishing infrastructure may no longer be active. However, the email still
+contains multiple high-confidence phishing indicators.
